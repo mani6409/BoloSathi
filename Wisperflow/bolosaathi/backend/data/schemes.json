@@ -1,0 +1,47 @@
+[
+  {
+    "name": "Pradhan Mantri Kisan Samman Nidhi (PM-KISAN)",
+    "category": "Income Support",
+    "description": "Direct cash transfer of ₹6,000 per year to small & marginal farmer families.",
+    "benefits": "₹6,000 annually per eligible farmer family, credited in three equal installments.",
+    "eligibility": "Landholding less than 2 hectares, No income from non‑agricultural sources exceeding ₹1 lakh per annum.",
+    "documents": "Aadhaar, land records, bank account details.",
+    "application": "Automatic enrolment through existing land and Aadhaar records; no separate application needed.",
+    "keywords": ["PM Kisan", "cash transfer", "farmer subsidy"],
+    "description_hi": "छोटे और सीमांत किसान परिवारों को प्रतिवर्ष ₹6,000 सीधे खाते में भेजे जाते हैं।",
+    "description_en": "Direct cash transfer of ₹6,000 per year to small and marginal farmer families.",
+    "state": "All India"
+  },
+  {
+    "name": "Pradhan Mantri Fasal Bima Yojana (PMFBY)",
+    "category": "Crop Insurance",
+    "description": "Insurance scheme protecting farmers against yield loss due to natural calamities, pests or diseases.",
+    "benefits": "Premium subsidised up to 100%; compensation based on insured sum insured.",
+    "eligibility": "All farmers cultivating any Kharif, Rabi or horticultural crops.",
+    "documents": "Aadhaar, land records, crop details, insurance form.",
+    "application": "Through banks, insurance companies, or online portals; submit claim after loss.",
+    "keywords": ["crop insurance", "PMFBY", "farm loss"],
+    "description_hi": "प्राकृतिक आपदियों, कीट या रोग से फसल नुकसान की स्थिति में किसानों को बिमा कवरेज प्रदान करता है।",
+    "description_en": "Insurance scheme protecting farmers against loss of crops due to natural calamities, pests, or diseases.",
+    "source_url": "https://pmfby.gov.in/",
+    "last_verified": "2023-12-31",
+    "state": "All India"
+  },
+  {
+    "name": "Kisan Credit Card (KCC)",
+    "category": "Credit",
+    "description": "Short‑term credit facility for purchase of agricultural inputs & other needs.",
+    "benefits": "Flexible repayment, lower interest rates, collateral‑free up to a limit.",
+    "eligibility": "All farmer families (including tenant farmers) with viable agricultural activities.",
+    "documents": "Aadhaar, land records, income proof, bank account.",
+    "application": "Apply at any participating bank; KCC issued based on eligibility assessment.",
+    "keywords": ["KCC", "agri credit", "farmer loan"],
+    "description_hi": "किसानों के लिए कृषि इनपुट और अन्य आवश्यकताओं के लिए लघु‑कालीन क्रेडिट सुविधा।",
+    "description_en": "Short‑term credit facility for purchase of agricultural inputs and other needs.",
+    "source_url": "https://www.cabri.in/kcc/",
+    "last_verified": "2023-12-31",
+    "state": "All India"
+  },
+  {
+    "name": "Soil Health Card Scheme",
+    "category": "..."

@@ -1,0 +1,29 @@
+version: "3.9"
+
+services:
+  backend:
+    build:
+      context: ./bolosaathi
+      dockerfile: backend/Dockerfile
+    container_name: bolosaathi-backend
+    environment:
+      - DATABASE_URL=sqlite:///bolosaathi.db
+    volumes:
+      - backend-data:/app/bolosaathi.db
+    expose:
+      - "8000"
+
+  frontend:
+    build:
+      context: ./bolosaathi
+      dockerfile: frontend/Dockerfile
+      context: ./bolosaathi/frontend
+      dockerfile: Dockerfile
+    container_name: bolosaathi-frontend
+    depends_on:
+      - backend
+    ports:
+      - "8080:80"
+
+volumes:
+  backend-data:
